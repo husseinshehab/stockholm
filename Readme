@@ -1,0 +1,23 @@
+# Inquisitor Project
+
+Inquisitor is a Python-based tool designed for network analysis and packet inspection. It provides functionalities for capturing and analyzing network traffic, and it can be integrated into security assessments or network performance monitoring.
+
+## Features
+
+- **Packet Capture**: Capture live network traffic using `tcpdump`.
+- **AES Encryption**: Decrypt captured packets encrypted with AES.
+- **Scapy Integration**: Uses `scapy` for packet manipulation and analysis.
+- **Simple Interface**: Easy-to-use command-line interface for quick setup and execution.
+
+## Requirements
+
+- Python 3.6+
+- Linux or macOS environment (Debian/Ubuntu recommended)
+- `libpcap-dev` and `tcpdump` system dependencies
+
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/inquisitor.git
